@@ -1,2 +1,3 @@
-# next-task-manager-jicq
-Automated issue comment bot repository
+# Next Task Manager Jicq
+
+Automated issue comment bot repository.
